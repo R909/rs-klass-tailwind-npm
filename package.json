@@ -1,0 +1,23 @@
+{
+  "name": "@ritusood/rs-klass-css",
+  "version": "1.0.4",
+  "description": "A lightweight utility-first CSS framework with rs- prefixed classes.",
+  "homepage": "https://my-tailwind-utility.vercel.app/",
+  "main": "dist/rs-klass.css",
+  "style": "dist/rs-klass.css",
+ "files": [
+  "dist",
+  "README.md",
+  "LICENSE"
+],
+  "keywords": [
+    "css",
+    "utility-css",
+    "css-framework",
+    "tailklass-alternative",
+    "rs-klass",
+    "frontend"
+  ],
+  "author": "Ritu Sood",
+  "license": "MIT"
+}
