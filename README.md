@@ -41,7 +41,7 @@ import "@ritusood/rs-klass-css/dist/rs-klass.css";
 ## Live Demo
 👉 https://my-tailwind-utility.vercel.app/
 
-![alt text](/src/assest/image.png)
+![alt text](image.png)
 
 ## License
 
